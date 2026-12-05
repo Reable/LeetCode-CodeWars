@@ -20,8 +20,8 @@ func Insert57(intervals [][]int, newInterval []int) [][]int {
 			break
 		}
 
-		if isOverlapping56(current, newInterval) {
-			newInterval = mergeTwo(current, newInterval)
+		if isOverlapping57(current, newInterval) {
+			newInterval = mergeTwo57(current, newInterval)
 		}
 
 	}
@@ -33,11 +33,11 @@ func Insert57(intervals [][]int, newInterval []int) [][]int {
 	return result
 }
 
-func isOverlapping(inv1, inv2 []int) bool {
+func isOverlapping57(inv1, inv2 []int) bool {
 	return max(inv1[0], inv2[0]) <= min(inv1[1], inv2[1])
 }
 
-func mergeTwo(i1, i2 []int) []int {
+func mergeTwo57(i1, i2 []int) []int {
 	return []int{
 		min(i1[0], i2[0]),
 		max(i1[1], i2[1]),
