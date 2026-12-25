@@ -6,7 +6,7 @@ import (
 )
 
 func TestMyQueue(t *testing.T) {
-	q := tasks.Constructo232()
+	q := tasks.Construct232()
 
 	// 1. Проверяем пустую очередь
 	if !q.Empty() {

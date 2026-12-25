@@ -5,7 +5,7 @@ type MyQueue232 struct {
 	output []int
 }
 
-func Constructo232() MyQueue232 {
+func Construct232() MyQueue232 {
 	return MyQueue232{}
 }
 
