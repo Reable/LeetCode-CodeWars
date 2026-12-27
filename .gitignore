@@ -1,5 +1,11 @@
+# macOS
 .DS_Store
 
-.idea
+# Редакторы
+.idea/
 
+# Архивы
 *.zip
+
+# Rust
+target/
